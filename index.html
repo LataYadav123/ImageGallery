@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="LKRmqpBSEuE0Ayetzon5cWbtnFDQJkaoEIXMWadYGKw" />
+    <title>Image Gallery</title>
+    <link rel="shortcut icon" href="Pic/Icon.png" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Image Gallery</h1>
+        <!-- Filter Buttons -->
+        <div class="filter-buttons-div">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="nature">Nature</button>
+            <button class="filter-btn" data-filter="architecture">Architecture</button>
+            <button class="filter-btn" data-filter="people">People</button>
+            
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery">
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 1.jpg" alt="Nature 1">
+                <div class="overlay">
+                    <h3>Beautiful Nature</h3>
+                    <p>Captured in the wild</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 2.jpg" alt="Nature 2">
+                <div class="overlay">
+                    <h3>Beautiful Nature</h3>
+                    <p>Captured in the wild</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 3.jpg" alt="Nature 3">
+                <div class="overlay">
+                    <h3>Beautiful Nature</h3>
+                    <p>Captured </p>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 4.jpg" alt="Nature 4">
+                <div class="overlay">
+                    <h3>Beautiful Nature</h3>
+                    <p>Captured </p>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 5.jpg" alt="Nature 5">
+                <div class="overlay">
+                    <h3>Beautiful Nature & Wildlife</h3>
+                    <p>Wild Animals</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="nature">
+                <img src="Image/Nature/Nature 6.jpg" alt="Nature 6">
+                <div class="overlay">
+                    <h3>Beautiful Nature & Wildlife</h3>
+                    <p>Wild Animals</p>
+                </div>
+            </div>
+
+            <div class="image-card" data-category="architecture">
+                <img src="Image/Architecture/Architecture 1.jpg" alt="Architecture 1">
+                <div class="overlay">
+                    <h3>Modern Architectures</h3>
+                    <p>Urban beauty</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="architecture">
+                <img src="Image/Architecture/Architecture 2.jpg" alt="Architecture 2">
+                <div class="overlay">
+                    <h3>Modern Architectures</h3>
+                </div>
+            </div>
+            <div class="image-card" data-category="architecture">
+                <img src="Image/Architecture/Architecture 3.jpg" alt="Architecture 3">
+                <div class="overlay">
+                    <h3>Modern Architectures</h3>
+                </div>
+            </div>
+            <div class="image-card" data-category="architecture">
+                <img src="Image/Architecture/Architecture 4.jpg" alt="Architecture 4">
+                <div class="overlay">
+                    <h3>Modern Architectures</h3>
+                </div>
+            </div>
+            <div class="image-card" data-category="architecture">
+                <img src="Image/Architecture/Architecture 5.jpg" alt="Architecture 5">
+                <div class="overlay">
+                    <h3>Modern Architectures</h3>
+                </div>
+            </div>
+            
+            <div class="image-card" data-category="people">
+                <img src="Image/People/People 1.jpg" alt="People 1">
+                <div class="overlay">
+                    <h3>Human Stories</h3>
+                    <p>Life Saving</p>
+                </div>
+            </div>
+             <div class="image-card" data-category="people">
+                <img src="Image/People/People 2.jpg" alt="People 2">
+                <div class="overlay">
+                    <h3>Human Life</h3>
+                    <p>Life Enjoyment</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="people">
+                <img src="Image/People/People 3.jpg" alt="People 3">
+                <div class="overlay">
+                    <h3>Human Lifestyle</h3>
+                    <p>Worklife</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="people">
+                <img src="Image/People/People 4.jpg" alt="People 4">
+                <div class="overlay">
+                    <h3>Human Nature</h3>
+                    <p>Playing</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="people">
+                <img src="Image/People/People 5.jpg" alt="People 5">
+                <div class="overlay">
+                    <h3>Human Life</h3>
+                    <p>Hardworking</p>
+                </div>
+            </div>
+            <div class="image-card" data-category="people">
+                <img src="Image/People/People 6.jpg" alt="People 6">
+                <div class="overlay">
+                    <h3>Human Life</h3>
+                    <p>Riskful</p>
+                </div>
+            </div>
+
+        </div>
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <span class="close">&times;</span>
+            <button class="nav-btn prev">&lt;</button>
+            <button class="nav-btn next">&gt;</button>
+            <img src="" alt="" class="lightbox-img">
+            <div class="lightbox-caption">
+                <h3></h3>
+                <p></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
